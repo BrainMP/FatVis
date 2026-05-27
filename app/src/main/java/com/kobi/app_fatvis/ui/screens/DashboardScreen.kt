@@ -86,7 +86,7 @@ fun DashboardScreen(userPrefs: UserPreferencesRepository) {
             verticalArrangement = Arrangement.spacedBy(20.dp)
         ) {
             Text(
-                text = "Tu Salud Visual importa",
+                text = "Mi salud visual importa",
                 style = MaterialTheme.typography.titleLarge,
                 color = MaterialTheme.colorScheme.primary
             )
